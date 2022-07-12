@@ -45,14 +45,32 @@ Below is the example of a character's folder, located in either `base\characters
    emotions\
       button1_off.png
       button2_off.png
+   custom_objections\
+      custom.gif
+      custom.wav
+      custom2.gif
+      custom2.wav
    Sprite.png
    Sprite2.png
    char.ini
    char_icon.png
    holdit.wav
    holdit_bubble.gif
+   iniswaps.ini
    objection.wav
    objection_bubble.gif
+   soundlist.ini
+   takethat.wav
+   takethat_bubble.gif
 ```
-You may also run across folders named `a` and `b`. This is an alternative to using the `(a)` and `(b)` prefixes for animated sprites.
-
+### Optional Files/Folders
+* `\a\` folder
+  * This serves as an alternative to `(a)` prefixes on animated sprites
+* `\b\` folder
+  * This serves as an alternative to `(b)` prefixes on animated sprites
+* `holdit`/`objection`/`takethat` WAV & `_bubble` files
+  * If your character doesn't use these, don't fret, because these files are pulled from the current theme if they are absent.
+* `iniswaps.ini`
+  * Introduced in 2.8, this appends additional characters into the INIswaps Dropdown. Can be particularly useful for moving between different versions of the same character, including outfits.
+* `soundlist.ini`
+  * This file extends the list of options for your SFX Dropdown, which is intended to be used to include character-specific SFX (such as voicelines).
